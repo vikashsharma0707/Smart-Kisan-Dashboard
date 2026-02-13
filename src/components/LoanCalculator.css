@@ -1,0 +1,63 @@
+.loan-card{
+    max-width:500px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:16px;
+    background:white;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.loan-card h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.loan-card label{
+    font-weight:600;
+    display:block;
+    margin-top:10px;
+}
+
+.loan-card input,
+.loan-card select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:8px;
+    border:1px solid #ddd;
+}
+
+.loan-card button{
+    width:100%;
+    padding:12px;
+    margin-top:20px;
+    border:none;
+    background:#2e7d32;
+    color:white;
+    font-size:16px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.loan-card button:hover{
+    background:#1b5e20;
+}
+
+.loan-result{
+    display:flex;
+    justify-content:space-between;
+    margin-top:25px;
+    gap:10px;
+}
+
+.result-box{
+    flex:1;
+    background:#f1f8f4;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.result-box h3{
+    color:#2e7d32;
+}

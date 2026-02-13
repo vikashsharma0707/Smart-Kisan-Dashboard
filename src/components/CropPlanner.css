@@ -1,0 +1,79 @@
+.planner-card{
+
+background: linear-gradient(135deg,#ffffff,#f7fafc);
+padding:30px;
+border-radius:20px;
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.planner-card:hover{
+transform:translateY(-6px);
+}
+
+/* title */
+.planner-card h2{
+text-align:center;
+margin-bottom:20px;
+font-size:28px;
+font-weight:700;
+color:#1b5e20;
+}
+
+/* select */
+.planner-select{
+width:100%;
+padding:14px;
+border-radius:12px;
+border:1px solid #ddd;
+margin-bottom:25px;
+font-size:16px;
+cursor:pointer;
+}
+
+/* grid */
+.planner-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:18px;
+}
+
+/* boxes */
+.planner-box{
+
+background:white;
+padding:18px;
+border-radius:14px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,.06);
+transition:.25s;
+}
+
+.planner-box:hover{
+transform:scale(1.05);
+}
+
+/* label */
+.planner-box span{
+display:block;
+color:#666;
+margin-bottom:6px;
+}
+
+/* value */
+.planner-box h3{
+color:#2e7d32;
+font-size:20px;
+}
+
+/* tip */
+.planner-tip{
+
+margin-top:25px;
+background:#e8f5e9;
+padding:16px;
+border-radius:12px;
+font-weight:500;
+color:#1b5e20;
+text-align:center;
+}

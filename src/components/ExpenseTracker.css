@@ -1,0 +1,72 @@
+.expense-card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+}
+
+.expense-card h2{
+text-align:center;
+margin-bottom:20px;
+color:#2e7d32;
+}
+
+.expense-form{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+gap:12px;
+margin-bottom:20px;
+}
+
+.expense-form input,
+.expense-form select{
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.expense-form button{
+background:#2e7d32;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:600;
+}
+
+.expense-form button:hover{
+background:#1b5e20;
+}
+
+.expense-total{
+font-size:22px;
+font-weight:700;
+text-align:center;
+margin:20px 0;
+color:#1b5e20;
+}
+
+.expense-item{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:14px;
+margin-bottom:10px;
+background:#f1f8e9;
+border-radius:12px;
+}
+
+.right button{
+margin-left:10px;
+background:#e53935;
+color:white;
+border:none;
+padding:6px 10px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.empty{
+text-align:center;
+color:#777;
+}

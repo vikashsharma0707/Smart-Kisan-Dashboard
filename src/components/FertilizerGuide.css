@@ -1,0 +1,52 @@
+.guide-container{
+    max-width:700px;
+    margin:40px auto;
+}
+
+.guide-container h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.search-box{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    margin-bottom:20px;
+}
+
+.crop-card{
+    background:white;
+    border-radius:14px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    margin-bottom:15px;
+    overflow:hidden;
+}
+
+.crop-header{
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    cursor:pointer;
+    background:#e8f5e9;
+}
+
+.crop-details{
+    padding:15px;
+}
+
+.fert-row{
+    display:flex;
+    justify-content:space-between;
+    padding:8px 0;
+    border-bottom:1px solid #eee;
+}
+
+.tip{
+    margin-top:10px;
+    padding:10px;
+    background:#f1f8f4;
+    border-radius:8px;
+    font-weight:500;
+}

@@ -1,0 +1,137 @@
+.fertilizer-info-card {
+  background: linear-gradient(135deg, #e8f5e9 0%, #f1f8e9 100%);
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: 0 8px 25px rgba(76, 175, 80, 0.1);
+  border: 1px solid #c5e1a5;
+  margin: 24px 0;
+}
+
+.info-title {
+  color: #1b5e20;
+  font-size: 1.7rem;
+  text-align: center;
+  margin: 0 0 12px 0;
+  font-weight: 600;
+}
+
+.intro-text {
+  text-align: center;
+  color: #555;
+  margin-bottom: 28px;
+  font-size: 1.05rem;
+}
+
+.types-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px 18px;
+}
+
+.type-card {
+  background: white;
+  border-radius: 12px;
+  padding: 18px 14px;
+  text-align: center;
+  border: 2px solid #a5d6a7;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.type-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.type-card.active {
+  border-color: #388e3c;
+  background: #f0fff0;
+}
+
+.fert-name {
+  font-size: 1.25rem;
+  color: #2e7d32;
+  margin: 0 0 8px 0;
+  font-weight: 600;
+}
+
+.fert-nutrient {
+  color: #424242;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.soluble-tag {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: white;
+}
+
+.soluble-tag.full    { background: #4caf50; }
+.soluble-tag.yes     { background: #81c784; }
+.soluble-tag.partial { background: #ff9800; }
+
+.details-card {
+  margin-top: 32px;
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 2px solid #81c784;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.details-card h3 {
+  color: #1b5e20;
+  margin: 0 0 18px 0;
+  font-size: 1.4rem;
+}
+
+.details-card small {
+  color: #555;
+  font-weight: normal;
+}
+
+.detail-row {
+  display: flex;
+  margin-bottom: 14px;
+  font-size: 1.02rem;
+}
+
+.detail-row strong {
+  color: #2e7d32;
+  min-width: 140px;
+  flex-shrink: 0;
+}
+
+.detail-row span {
+  color: #333;
+  flex: 1;
+}
+
+.no-selection {
+  text-align: center;
+  padding: 40px 20px;
+  color: #757575;
+  font-style: italic;
+  background: rgba(255,255,255,0.5);
+  border-radius: 12px;
+  margin-top: 24px;
+}
+
+/* Mobile friendly */
+@media (max-width: 600px) {
+  .types-grid {
+    grid-template-columns: 1fr;
+  }
+  .detail-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .detail-row strong {
+    min-width: auto;
+  }
+}
