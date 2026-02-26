@@ -4,6 +4,7 @@ import './i18n';
 
 function App() {
   return <Home />;
+  //app
 }
 
 export default App;
